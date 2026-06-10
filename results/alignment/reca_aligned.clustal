@@ -1,0 +1,172 @@
+CLUSTAL O(1.2.4) multiple sequence alignment
+
+
+Bac_P74737_recA                                                                                            ------------------------------------------------------------	0
+Bac_Q5SHB2_recA                                                                                            ------------------------------------------------------------	0
+Bac_P0A7G6_recA                                                                                            ------------------------------------------------------------	0
+Bac_P16971_recA                                                                                            ------------------------------------------------------------	0
+Bac_Q59560_recA                                                                                            ------------------------------------------------------------	0
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      ---------------------------------------------------------MEK	3
+Euk_P25454_RAD51                                                                                           MSQVQEQHISESQLQYGNGSLMSTVPADLSQSVVDGNGNGSSEDIEATNGSGDGGGLQEQ	60
+Euk_P94102_RAD51                                                                                           ------------------------------------------------------MTTMEQ	6
+Euk_Q06609_RAD51                                                                                           ---------------------------------------------------------MAM	3
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         ---------------------------------------------------------MAM	3
+Arc_B0R7Y4_radA                                                                                            ------------------------------------------------------------	0
+Arc_Q49593_radA                                                                                            ------------------------------------------------------------	0
+Arc_Q55075_radA                                                                                            ------------------------------------------------------------	0
+Arc_O74036_radA                                                                                            ------------------------------------------------------------	0
+Arc_O29269_radA                                                                                            ------------------------------------------------------------	0
+                                                                                                                                                                       
+
+Bac_P74737_recA                                                                                            ------------------------------------------------------------	0
+Bac_Q5SHB2_recA                                                                                            ------------------------------------------------------------	0
+Bac_P0A7G6_recA                                                                                            ------------------------------------------------------------	0
+Bac_P16971_recA                                                                                            ------------------------------------------------------------	0
+Bac_Q59560_recA                                                                                            ------------------------------------------------------------	0
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      L----TNVQAQQEEEEEEGPLS-----------------VTKLIGGSITAKDIKLLQQAS	42
+Euk_P25454_RAD51                                                                                           AEAQGEMEDEAYDEAALGSFVP-----------------IEKLQVNGITMADVKKLRESG	103
+Euk_P94102_RAD51                                                                                           RRNQNAVQQQDDEE-TQHGPFP-----------------VEQLQAAGIASVDVKKLRDAG	48
+Euk_Q06609_RAD51                                                                                           QMQLEANADTSVEE-ESFGPQP-----------------ISRLEQCGINANDVKKLEEAG	45
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         QAHYEA---EATEE-EHFGPQA-----------------ISRLEQCGINANDVKKLEEAG	42
+Arc_B0R7Y4_radA                                                                                            ------------------------------------MPESDLEELPGVGPATAEKLRDNG	24
+Arc_Q49593_radA                                                                                            ------MITFIYFFGNIIYYLPIYSYINNYKFMLMVIIMDDLTQLPGVGPTTAEKLKEAG	54
+Arc_Q55075_radA                                                                                            --------------------------MS--NEVEQKKNIKTINDLPGISQTVINKLIEAG	32
+Arc_O74036_radA                                                                                            --MAGEEVKEIDEFEELG-FEPATEETP--KKKKKEKIIRSIEDLPGVGPATAEKLREAG	55
+Arc_O29269_radA                                                                                            --------------------------MS--EESNEETKIIELEDIPGVGPETARKLREAG	32
+                                                                                                                                                                       
+
+Bac_P74737_recA                                                                                            -----------------MASTNISDREKALNAALAQIER-SFGKGAIMRLGDATQMRVET	42
+Bac_Q5SHB2_recA                                                                                            ---------------------MDESKRKALENALKAIEK-EFGKGAVMRLGEMPKQQVDV	38
+Bac_P0A7G6_recA                                                                                            -------------------MAIDENKQKALAAALGQIEK-QFGKGSIMRLGEDRSMDVET	40
+Bac_P16971_recA                                                                                            ----------------------MSDRQAALDMALKQIEK-QFGKGSIMKLGEKTDTRIST	37
+Bac_Q59560_recA                                                                                            ------------------MAQQAPDREKALELAMAQIDK-NFGKGSVMRLGEEVRQPISV	41
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      LHTVESVANATKKQLMAIPGLGGGKVEQIITEANKLVPL-GFLSART---FYQMRADVVQ	98
+Euk_P25454_RAD51                                                                                           LHTAEAVAYAPRKDLLEIKGISEAKADKLLNEAARLVPM-GFVTAAD---FHMRRSELIC	159
+Euk_P94102_RAD51                                                                                           LCTVEGVAYTPRKDLLQIKGISDAKVDKIVEAASKLVPL-GFTSASQ---LHAQRQEIIQ	104
+Euk_Q06609_RAD51                                                                                           FHTVEAVAYAPKKELINIKGISEAKADKILAEAAKLVPM-GFTTATE---FHQRRSEIIQ	101
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         FHTVEAVAYAPKKELLNIKGISEAKAEKILAEAAKLVPM-GFTTATE---FHQRRSEIIQ	98
+Arc_B0R7Y4_radA                                                                                            FDAFQSLAVANSAELSNTADIGESTAADVIQAAREAADVGGFETGAT---VLERREQIGK	81
+Arc_Q49593_radA                                                                                            YTDFMKIATASIGELTEIDGISEKAAARIIEAARELCNL-GFKSGTE---VLSQRKNIWK	110
+Arc_Q55075_radA                                                                                            YSSLETLAVASPQDLSVAAGIPLSTAQKIIKEARDALDI-RFKTALE---VKKERMNVKK	88
+Arc_O74036_radA                                                                                            YDTLEAIAVASPIELKEVAGISEGTALKIIQAARKAANLGTFMRADE---YLKKRATIGR	112
+Arc_O29269_radA                                                                                            YSTIEAVAVASPSELANVGGITEGNAVKIIQAARKLANIGGFESGDK---VLERRRSVKK	89
+                                                                                                                                        :  *        *  .            :  
+
+Bac_P74737_recA                                                                                            ISTGALTLDLALG-GGLPKGRIVEIYGPESSGKTTLALHAVAATQQ--------------	87
+Bac_Q5SHB2_recA                                                                                            IPTGSLALDLALGIGGIPRGRIVEIYGPESGGKTTLALTIIAQAQR--------------	84
+Bac_P0A7G6_recA                                                                                            ISTGSLSLDIALGAGGLPMGRIVEIYGPESSGKTTLTLQVIAAAQR--------------	86
+Bac_P16971_recA                                                                                            VPSGSLALDTALGIGGYPRGRIIEVYGPESSGKTTVALHAIAEVQQ--------------	83
+Bac_Q59560_recA                                                                                            IPTGSISLDVALGIGGLPRGRVIEIYGPESSGKTTVALHAVANAQA--------------	87
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      LSTGSKELDKLLG-GGIETGSITEIFGEFRCGKTQLCHTLAVTCQLPISQK---------	148
+Euk_P25454_RAD51                                                                                           LTTGSKNLDTLLG-GGVETGSITELFGEFRTGKSQLCHTLAVTCQIPLDIG---------	209
+Euk_P94102_RAD51                                                                                           ITSGSRELDKVLE-GGIETGSITELYGEFRSGKTQLCHTLCVTCQLPMDQG---------	154
+Euk_Q06609_RAD51                                                                                           ITTGSKELDKLLQ-GGIETGSITEMFGEFRTGKTQICHTLAVTCQLPIDRG---------	151
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         ISTGSKELDKLLQ-GGVETGSITEMFGEFRTGKTQLCHTLAVTCQLPIDRG---------	148
+Arc_B0R7Y4_radA                                                                                            LTWNIPEVDDLLG-GGVETQSITEVYGEFGAGKSQVTHQLAVNVQLPTEYG---------	131
+Arc_Q49593_radA                                                                                            LSTGSKNLDEILG-GGLESQSVTEFAGMFGSGKTQIAHQACVNLQCPERIVADDAIKDEI	169
+Arc_Q55075_radA                                                                                            ISTGSQALDGLLA-GGIETRTMTEFFGEFGSGKTQLCHQLSVNVQLPPEKG---------	138
+Arc_O74036_radA                                                                                            ISTGSKSLDKLLG-GGIETQAITEVFGEFGSGKTQLAHTLAVMVQLPPEEG---------	162
+Arc_O29269_radA                                                                                            ITTGSKDLDELLG-GGVETQAITEFFGEFGSGKTQICHQLAVNVQLPEDEG---------	139
+                                                                                                           :  .   :*  *  **     : *. *    **: :     .  *               
+
+Bac_P74737_recA                                                                                            -AGGVAAFVDAEHALDPVY----SKALGVD------------------------I----D	114
+Bac_Q5SHB2_recA                                                                                            -RGGVAAFVDAEHALDPLY----AQRLGVQ------------------------V----E	111
+Bac_P0A7G6_recA                                                                                            -EGKTCAFIDAEHALDPIY----ARKLGVD------------------------I----D	113
+Bac_P16971_recA                                                                                            -QGGQAAFIDAEHALDPVY----AQKLGVN------------------------I----E	110
+Bac_Q59560_recA                                                                                            -AGGIAAFIDAEHALDPEY----AKKLGVD------------------------T----D	114
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      GGEGKCMYIDTENTFRPERLAAIAQRYKLN------------------------ESEVLD	184
+Euk_P25454_RAD51                                                                                           GGEGKCLYIDTEGTFRPVRLVSIAQRFGLD------------------------PDDALN	245
+Euk_P94102_RAD51                                                                                           GGEGKAMYIDAEGTFRPQRLLQIADRFGLN------------------------GADVLE	190
+Euk_Q06609_RAD51                                                                                           GGEGKAMYIDTEGTFRPERLLAVAERYGLS------------------------GSDVLD	187
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         GGEGKAMYIDTEGTFRPERLLAVAERYGLS------------------------GSDVLD	184
+Arc_B0R7Y4_radA                                                                                            GLHGRAVFIDSEDTFRPERIDDMVRGLSDETLQAAMEAHEIEGSTDDEDTLTELVDAFLD	191
+Arc_Q49593_radA                                                                                            LNEPKAVYIDTEGTFRPERIVQMAEALGLD------------------------GNEVLN	205
+Arc_Q55075_radA                                                                                            GLSGKAVYIDTEGTFRWERIENMAKALGLD------------------------IDNVMN	174
+Arc_O74036_radA                                                                                            GLNGSVIWIDTENTFRPERIREIAQNRGLD------------------------PDEVLK	198
+Arc_O29269_radA                                                                                            GLEGSVIIIDTENTFRPERIIQMAEAKGLD------------------------GNEVLK	175
+                                                                                                                   :*:* ::              .                             .
+
+Bac_P74737_recA                                                                                            NLLVAQPDNGESA-------LEIVD-QLVRSTAVDIIVVDSVAALVPRAEI-EGEMGDTS	165
+Bac_Q5SHB2_recA                                                                                            DLLVSQPDTGEQA-------LEIVE-LLARSGAVDVIVVDSVAALVPRAEI-EGEMGDQH	162
+Bac_P0A7G6_recA                                                                                            NLLCSQPDTGEQA-------LEICD-ALARSGAVDVIVVDSVAALTPKAEI-EGEIGDSH	164
+Bac_P16971_recA                                                                                            ELLLSQPDTGEQA-------LEIAE-ALVRSGAVDIVVVDSVAALVPKAEI-EGDMGDSH	161
+Bac_Q59560_recA                                                                                            SLLVSQPDTGEQA-------LEIAD-MLVRSGALDIIVIDSVAALVPRAEI-EGEMGDSH	165
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      NVAFTRAHNSDQQTKLIQMAAGMLFE-----SRYALLIVDSAMALYRSDYIGRGELAARQ	239
+Euk_P25454_RAD51                                                                                           NVAYARAYNADHQLRLLDAAAQMMSE-----SRFSLIVVDSVMALYRTDFSGRGELSARQ	300
+Euk_P94102_RAD51                                                                                           NVAYARAYNTDHQSRLLLEAASMMIE-----TRFALLIVDSATALYRTDFSGRGELSARQ	245
+Euk_Q06609_RAD51                                                                                           NVAYARAFNTDHQTQLLYQASAMMVE-----SRYALLIVDSATALYRTDYSGRGELSARQ	242
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         NVAYARAFNTDHQTQLLYQASAMMAE-----SRYALLIVDSATALYRTDYSGRGELSARQ	239
+Arc_B0R7Y4_radA                                                                                            KIHVAKGFNSNHQMLLAEKAKEIASEHEDGDWPVRMLTVDSLTAHFRAEYVGRGELADRQ	251
+Arc_Q49593_radA                                                                                            NIFVARAYNSDMQMLYAENVEN----LIREGHNIKLVIVDSLTSTFRTEYIGRGKLAERQ	261
+Arc_Q55075_radA                                                                                            NIYYIRAINTDHQIAIVDDLQE----LVSKDPSIKLIVVDSVTSHFRAEYPGRENLAVRQ	230
+Arc_O74036_radA                                                                                            HIYVARAFNSNHQMLLVQQAEDKIKELLNTDRPVKLLIVDSLTSHFRSEYIGRGALAERQ	258
+Arc_O29269_radA                                                                                            NIYVAQAYNSNHQMLLVDNAKELAEKLKKEGRPVRLIIVDSLMSHFRAEYVGRGTLADRQ	235
+                                                                                                            :   :  . :                        :: :**  :        .  :.   
+
+Bac_P74737_recA                                                                                            VGSQARLMSKAMRKIAGNIGRSGCLVIFLNQLRQKIG---VTYGSPEVTTGGNALKFYAS	222
+Bac_Q5SHB2_recA                                                                                            VGLQARLMSQALRKLTAVLAKSNTAAIFINQVREKVG---VTYGNPETTPGGRALKFYAS	219
+Bac_P0A7G6_recA                                                                                            MGLAARMMSQAMRKLAGNLKQSNTLLIFINQIRMKIG---VMFGNPETTTGGNALKFYAS	221
+Bac_P16971_recA                                                                                            VGLQARLMSQALRKLSGAINKSKTIAIFINQIREKVG---VMFGNPETTPGGRALKFYSS	218
+Bac_Q59560_recA                                                                                            VGLQARLMSQALRKMTGALNNSGTTAIFINQLREKIG---VMFGSPETTTGGKALKFYAS	222
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      -----NHLGLFLRMLQRLADEFGVAVVITNQVTASLDGAPGM-FDAKKPIGGHIMAHSST	293
+Euk_P25454_RAD51                                                                                           -----MHLAKFMRALQRLADQFGVAVVVTNQVVAQVDGGMAFNPDPKKPIGGNIMAHSST	355
+Euk_P94102_RAD51                                                                                           -----MHLAKFLRSLQKLADEFGVAVVITNQVVAQVDGSALFAGPQFKPIGGNIMAHATT	300
+Euk_Q06609_RAD51                                                                                           -----MHLARFLRMLLRLADEFGVAVVITNQVVAQVDGAAMFAADPKKPIGGNIIAHAST	297
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         -----MHLARFLRMLLRLADEFGVAVVITNQVVAQVDGAAMFAADPKKPIGGNIIAHAST	294
+Arc_B0R7Y4_radA                                                                                            -----QKLNKHLHDLEKVGNLYNAAVLVTNQVQSNPD---AFFGDPTKPIGGNILGHKST	303
+Arc_Q49593_radA                                                                                            -----QKLGRHMATLNKLADIYNCVVIVTNQVAARPD---ALFGPSEQAIGGHIVGHAAT	313
+Arc_Q55075_radA                                                                                            -----QKLNKHLHQLTRLAEVYDIAVIITNQVMARPD---MFYGDPTVAVGGHTLYHVPG	282
+Arc_O74036_radA                                                                                            -----QKLAKHLADLHRLANLYDIAVFVTNQVQARPD---AFFGDPTRPIGGHILAHSAT	310
+Arc_O29269_radA                                                                                            -----QKLNRHLHDLMKFGELYNAAIVVTNQVMARPD---VLFGDPTKPVGGHIVAHTAT	287
+                                                                                                                  :   :  :           .. **:    .             **. : .   
+
+Bac_P74737_recA                                                                                            VRLDIRRIQTLKKGTEGEYGIRAKVKVAKNKVAPPFRIAE--FDIIFGQGISRMGCTIDL	280
+Bac_Q5SHB2_recA                                                                                            VRLDVRKSGQPIKVGNEAVGVKVRVKVVKNKLAPPFREAE--LEIYFGRGLDPVADLVNV	277
+Bac_P0A7G6_recA                                                                                            VRLDIRRIGA-VKEGENVVGSETRVKVVKNKIAAPFKQAE--FQILYGEGINFYGELVDL	278
+Bac_P16971_recA                                                                                            VRLEVRRAEQ-LKQGNDVMGNKTKIKVVKNKVAPPFRTAE--VDIMYGEGISKEGEIIDL	275
+Bac_Q59560_recA                                                                                            VRLDVRRIET-LKDGTDAVGNRTRVKVVKNKVSPPFKQAE--FDILYGQGISREGSLIDM	279
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      TRLYLRKGKGE----------T---RICKIYDSPCLPESEAMFAI-LPDGIGDARE----	335
+Euk_P25454_RAD51                                                                                           TRLGFKKGKGC----------Q---RLCKVVDSPCLPEAECVFAI-YEDGVGDPRE----	397
+Euk_P94102_RAD51                                                                                           TRLALRKGRAE----------E---RICKVISSPCLPEAEARFQI-STEGVTDCKD----	342
+Euk_Q06609_RAD51                                                                                           TRLYLRKGRGE----------T---RICKIYDSPCLPEAEAMFAI-NADGVGDAKD----	339
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         TRLYLRKGRGE----------T---RICKIYDSPCLPEAEAMFAI-NADGVGDAKD----	336
+Arc_B0R7Y4_radA                                                                                            FRMYLRKSKND----------K---RIVKLVDAPNLADGEAVMRV-QDEGLKPE------	343
+Arc_Q49593_radA                                                                                            FRIFLRKAKGD----------K---RVAKLYDSPHLPDAEAMFRI-TEKGIHD-------	352
+Arc_Q55075_radA                                                                                            IRIQLKKSRGN----------R---RIARVVDAPHLPEGEVVFAL-TEEGIRDAEE----	324
+Arc_O74036_radA                                                                                            LRVYLRKGKGG----------K---RIARLIDAPHLPEGEAVFSI-TEKGIED-------	349
+Arc_O29269_radA                                                                                            FRIYLKKGKDD----------L---RIARLIDSPHLPEGEAIFRV-TERGIEDAEE----	329
+                                                                                                            *: .::                  :: :   :  :  .*  . :    *:         
+
+Bac_P74737_recA                                                                                            AEKCEVITRKGAWYSYNGENIAQGRDNAMKYLEENPEIAATIDQQVREKLSLVNAVFPVE	340
+Bac_Q5SHB2_recA                                                                                            AVAAGVIEKAGSWFSYGELRLGQGKEKAAEALRERPELLEEIRAKVLERSDQVV---LAA	334
+Bac_P0A7G6_recA                                                                                            GVKEKLIEKAGAWYSYKGEKIGQGKANATAWLKDNPETAKEIEKKVRELLLSNPNSTPDF	338
+Bac_P16971_recA                                                                                            GTELDIVQKSGSWYSYEEERLGQGRENAKQFLKENKDIMLMIQEQIREHYGLDNNGVVQQ	335
+Bac_Q59560_recA                                                                                            GVEHGFIRKSGSWFTYEGEQLGQGKENARKFLLENTDVANEIEKKIKEKLGIGAVVTAEA	339
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      --------------------------S---------------------------------	336
+Euk_P25454_RAD51                                                                                           --------------------------EDE-------------------------------	400
+Euk_P94102_RAD51                                                                                           ------------------------------------------------------------	342
+Euk_Q06609_RAD51                                                                                           ------------------------------------------------------------	339
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         ------------------------------------------------------------	336
+Arc_B0R7Y4_radA                                                                                            ------------------------------------------------------------	343
+Arc_Q49593_radA                                                                                            ------------------------------------------------------------	352
+Arc_Q55075_radA                                                                                            ------------------------------------------------------------	324
+Arc_O74036_radA                                                                                            ------------------------------------------------------------	349
+Arc_O29269_radA                                                                                            --------------------------KDKKKRKK--------------------------	337
+                                                                                                                                                                       
+
+Bac_P74737_recA                                                                                            TEDGA-EEQGEDGDF--	354
+Bac_Q5SHB2_recA                                                                                            GEDEGE-----------	340
+Bac_P0A7G6_recA                                                                                            SVDDSEGVAETNEDF--	353
+Bac_P16971_recA                                                                                            QAEE----TQEELEFEE	348
+Bac_Q59560_recA                                                                                            -DDV----LPAPVDF--	349
+sp|Q27297|spn-A_EUK_DNA_repair_protein_Rad51_homolog_OSDrosophila_melanogaster_OX7227_GNspn-A_PE1_SV1      -----------------	336
+Euk_P25454_RAD51                                                                                           -----------------	400
+Euk_P94102_RAD51                                                                                           -----------------	342
+Euk_Q06609_RAD51                                                                                           -----------------	339
+sp|Q91918|rad51-a_EUK_DNA_repair_protein_RAD51_homolog_A_OSXenopus_laevis_OX8355_GNrad51-a_PE1_SV1         -----------------	336
+Arc_B0R7Y4_radA                                                                                            -----------------	343
+Arc_Q49593_radA                                                                                            -----------------	352
+Arc_Q55075_radA                                                                                            -----------------	324
+Arc_O74036_radA                                                                                            -----------------	349
+Arc_O29269_radA                                                                                            -----------------	337
+                                                                                                                            

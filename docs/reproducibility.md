@@ -1,43 +1,122 @@
-# Reproducibility
+# Reproducibility Guide
 
-Ensuring reproducibility is a core tenet of this project. Follow these steps to reproduce the entire environment and analysis.
+This document describes how to set up the environment and execute the phylogenetic analysis pipeline from scratch.
 
-## Environment Setup
+## Prerequisites
 
-You can set up the required Python environment using either Conda or standard pip.
+- **Python:** Version 3.10 or higher.
+- **Package Manager:** `conda` (Miniconda/Anaconda) is recommended, but standard `pip` can also be used.
+- **Internet Access:** Necessary for the first-time run to fetch sequences from the UniProt API and submit alignment jobs to the EBI Clustal Omega API.
 
-### Using Conda (Recommended)
-1. Ensure Conda/Miniconda is installed.
-2. Run the following command in the repository root:
-   ```bash
-   conda env create -f environment.yml
-   conda activate microbiome-dashboard
-   ```
+## Environment Installation
 
-### Using pip
-1. Create a virtual environment:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows use: venv\Scripts\activate
-   ```
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### Option 1: Conda (Recommended)
 
-## Running the Data Pipeline
-If you wish to re-run the data processing and diversity calculations from scratch:
-1. Ensure the raw datasets are located in `data/raw/`.
-2. Run the processing pipeline:
-   ```bash
-   python src/data_processing/pipeline.py
-   python src/data_processing/diversity_calc.py
-   ```
-This will populate the `data/processed/` directory.
+To create a clean environment using the provided `environment.yml` file, run:
 
-## Running the Dashboard
-To launch the Streamlit dashboard locally:
 ```bash
-streamlit run dashboard/app.py
+conda env create -f environment.yml
+conda activate phylo-analysis
 ```
-The dashboard will open automatically in your default web browser at `http://localhost:8501`.
+
+### Option 2: Pip
+
+If you prefer standard virtual environments, create one and install the packages listed in `requirements.txt`:
+
+```bash
+# Create and activate a virtual environment
+python -m venv venv
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+---
+
+## Executing the Pipeline
+
+The pipeline is split into four numbered Python scripts located in the `scripts/` directory. They must be run sequentially.
+
+### 1. Fetch Sequences
+
+Fetch RecA, RadA, and RAD51 homologous sequences for the 15 target species from UniProt:
+
+```bash
+python scripts/01_fetch_sequences.py
+```
+
+*   **Inputs:** None (queries UniProt REST API online).
+*   **Outputs:**
+    *   `data/raw/homologs_raw.fasta` (Raw sequence file)
+    *   `data/metadata/sequence_metadata.csv` (CSV sheet containing accession numbers and taxonomies)
+    *   `results/sequences/reca_homologs.fasta` (Curated and formatted sequences)
+
+### 2. Perform Multiple Sequence Alignment
+
+Align the curated sequences using the EBI Clustal Omega REST API:
+
+```bash
+python scripts/02_align_sequences.py
+```
+
+*   **Inputs:** `results/sequences/reca_homologs.fasta`
+*   **Outputs:**
+    *   `results/alignment/reca_aligned.fasta` (Aligned FASTA format)
+    *   `results/alignment/reca_aligned.clustal` (Clustal alignment format)
+
+### 3. Build Phylogenetic Tree
+
+Trim the alignment and compute the Neighbor-Joining tree with 100 bootstrap replicates:
+
+```bash
+python scripts/03_build_tree.py
+```
+
+*   **Inputs:** `results/alignment/reca_aligned.fasta`
+*   **Outputs:**
+    *   `results/tree/reca_nj.nwk` (Unrooted tree file in Newick format)
+    *   `results/tree/reca_nj_bootstrap.nwk` (Tree file containing bootstrap values)
+
+### 4. Visualize the Tree
+
+Root the tree and plot the resulting dendrogram, saving it as publication-quality figures:
+
+```bash
+python scripts/04_visualize_tree.py
+```
+
+*   **Inputs:** `results/tree/reca_nj_bootstrap.nwk` and `data/metadata/sequence_metadata.csv`
+*   **Outputs:**
+    *   `figures/reca_phylogeny.png` (Domain-colored tree diagram)
+    *   `figures/reca_phylogeny_annotated.png` (Tree diagram annotated with bootstrap support)
+
+---
+
+## One-Step Execution
+
+For convenient end-to-end execution, you can run the pipeline wrapper script.
+
+### On Windows (PowerShell/CMD):
+```cmd
+scripts\run_pipeline.bat
+```
+
+### On macOS/Linux:
+```bash
+chmod +x scripts/run_pipeline.sh
+./scripts/run_pipeline.sh
+```
+
+---
+
+## Verification and Testing
+
+To verify the installation and the validity of the sequence and alignment outputs, run the automated test suite:
+
+```bash
+python -m pytest tests/ -v
+```

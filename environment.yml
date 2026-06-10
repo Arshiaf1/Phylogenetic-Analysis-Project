@@ -1,4 +1,4 @@
-name: microbiome-dashboard
+name: phylo-analysis
 channels:
   - conda-forge
   - bioconda
@@ -6,14 +6,17 @@ channels:
 dependencies:
   - python>=3.10
   - pip
-  - pandas
-  - numpy
-  - scikit-learn
-  - matplotlib
-  - seaborn
+  - biopython>=1.81
+  - numpy>=1.24
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - seaborn>=0.12
+  - scipy>=1.10
   - jupyter
+  - ipykernel
+  - requests>=2.28
+  # Optional external alignment tools (recommended for best results)
+  # - mafft        # preferred MSA tool; install via: conda install -c bioconda mafft
+  # - muscle       # alternative MSA tool
   - pip:
-      - streamlit
-      - plotly
-      - scikit-bio
-      - biom-format
+      - pytest

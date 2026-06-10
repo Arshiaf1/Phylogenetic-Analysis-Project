@@ -1,10 +1,25 @@
-streamlit==1.32.2
-pandas==2.2.1
-numpy==1.26.4
-plotly==5.20.0
-scikit-bio==0.5.9
-scikit-learn==1.4.1.post1
-matplotlib==3.8.3
-seaborn==0.13.2
-jupyter==1.0.0
-biom-format==2.1.15
+# Core dependencies for the phylogenetic analysis pipeline
+biopython>=1.81
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+requests>=2.28
+
+# Development and notebook support
+jupyter
+ipykernel
+pytest
+
+# Notes
+# ------
+# MAFFT and MUSCLE (external alignment tools) must be installed separately.
+# See docs/reproducibility.md for installation instructions.
+#
+# Install Python dependencies:
+#   pip install -r requirements.txt
+#
+# Recommended (conda):
+#   conda env create -f environment.yml
+#   conda activate phylo-analysis
